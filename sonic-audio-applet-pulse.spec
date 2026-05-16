@@ -26,15 +26,17 @@ BuildRequires: cmake(KF6ConfigWidgets)
 # BuildRequires: cmake(Plasma) >= 5.90.0
 # BuildRequires: cmake(PlasmaQuick)
 # BuildRequires: cmake(KF6Kirigami2)
+# BuildRequires: cmake(KF6DocTools)
+# BuildRequires: cmake(KF6GlobalAccel)
 BuildRequires: %{_lib}SonicFrameworksCoreAddons-devel
 BuildRequires: %{_lib}SonicDE-devel
 BuildRequires: %{_lib}SonicFrameworksQuickUI-devel
+BuildRequires: %{_lib}SonicFrameworksDocTools-devel
+BuildRequires: %{_lib}SonicFrameworksKeybind-devel
 
 BuildRequires: cmake(KF6Declarative)
-BuildRequires: cmake(KF6GlobalAccel)
 BuildRequires: cmake(KF6I18n)
 BuildRequires: cmake(KF6DBusAddons)
-BuildRequires: cmake(KF6DocTools)
 BuildRequires: cmake(KF6Notifications)
 BuildRequires: cmake(KF6StatusNotifierItem)
 BuildRequires: cmake(KF6KCMUtils)
